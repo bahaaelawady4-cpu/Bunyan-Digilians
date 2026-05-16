@@ -13,7 +13,7 @@ function Dashboard() {
   return (
     <FormContextProvider>
       <>
-        <Navbar adminName="mohamed" />
+        <Navbar adminName="Bahaa" />
         <div className="d-flex">
           <Sidebar />
           <main className="flex-grow-1">
